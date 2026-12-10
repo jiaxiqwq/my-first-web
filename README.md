@@ -3,7 +3,7 @@
 这是我学习前端第一周完成的静态网页项目。使用了 HTML5 语义化标签搭建页面结构，并包含了表单和表格。
 
 ## 🔗 在线预览
-👉 [点击这里访问我的网页](https://jiaxiqwg.github.io/my-first-web/)
+👉 [点击这里访问我的网页](https://jiaxiqwg.github.io/my-first-web/未定)
 
 ## 🛠️ 技术栈
 - **HTML5** (语义化标签、表单、表格)
